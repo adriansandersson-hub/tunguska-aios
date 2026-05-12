@@ -4,13 +4,20 @@
 2026-05-12
 
 ## Phase
-Concept complete. Pre-production. AIOS setup.
+Pre-production. AIOS setup complete. Phase 0 (Unreal project setup) not yet started.
 
 ## What Exists
 - Full game concept defined
 - One-page PDF created
 - Unreal MVP direction defined
-- AIOS repo created (this repo)
+- AIOS repo created and fully structured (this repo)
+- CLAUDE.md project brain
+- Context files: game-concept, mvp-plan, zone-1-layout, assets, current-status
+- Decisions log with initial entry
+- Session prompts: session-start, session-end, scope-guard, level-audit
+- Claude Code slash commands: /onboard-tunguska, /audit-tunguska, /level-up-tunguska, /scope-guard
+- Unreal Python scripts: create_project_folders, validate_asset_names, list_level_actors, setup_atmosphere, spawn_anomaly_placeholder, report_signal_sources
+- CLI helpers: status.sh, log-decision.sh, new-session.sh
 - Unreal project: not yet created
 
 ## What Is Missing
